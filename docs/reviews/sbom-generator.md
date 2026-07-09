@@ -222,3 +222,106 @@ the three Major items first: flip the D2 default to left-trim continuation lines
 validate and lower-case `-U` against the serialNumber pattern (Phases 5-6), and state the
 grammar token-adjacency rules (Phase 2). Fold the Minor clarifications into the plan text
 as the relevant phases are reached.
+
+---
+
+# Review round 2: revised plan
+
+Re-review after the plan was revised (still no implementation; plan-stage review).
+
+## Summary
+
+The revision resolves every finding from round 1, each in the recommended direction and
+with the supporting evidence folded into the plan text. The three Major items are closed:
+D2 now left-trims continuation lines (lines 69-73, 344-353); `-U` is lower-cased and
+pattern-checked against the schema `serialNumber` regex with a non-zero exit on a
+non-conforming value (D5 lines 357-362, L4 lines 309-312); and the grammar section now
+states exact token adjacency with sample-matching examples (lines 77-90). The five Minor
+and actionable Note items are also closed: the three-case qualifier rule (92-97), input-side
+licence-constraint enforcement (174-177), UTF-8 validation on read (178-179), the corrected
+HTTP-redirect note (26-29), the accepted no-`-D` consequence (340-343), verbatim `__SVN__`
+with expansion attributed to the product build (139), and a new D8 pinning the tool version
+for golden stability (367-369). The plan is now in strong shape. Three new Minor items
+remain, all implementation-detail refinements that surface during the relevant phases and
+none of which affects the architecture.
+
+## Findings
+
+### Resolved from round 1
+
+All round-1 findings are addressed: Major D2 (continuation whitespace), Major D5 (`-U`
+schema validity), Major grammar adjacency, and Minors on qualifier cases, licence input
+constraints, invalid-UTF-8 handling, and the stale HTTP claim. No residual concern on any
+of them.
+
+### Minor: `-std=c11 -Werror` breaks `getline`/`getrandom` without a feature-test macro
+
+The plan commits to `-std=c11 ... -Werror` (build section) and to `getline(3)` and
+`getrandom(2)` (architecture section) but does not define a feature-test macro. Verified in
+this environment (gcc 12.2): `gcc -std=c11 -Wall -Wextra -Werror` on a `getline` call fails
+to compile (`ssize_t` undeclared, `getline` implicitly declared) because `-std=c11` defines
+`__STRICT_ANSI__` and hides POSIX declarations. Results across macros:
+
+```
+(none)                        getline=FAIL  getrandom=OK
+_POSIX_C_SOURCE=200809L        getline=OK    getrandom=OK
+_DEFAULT_SOURCE                getline=OK    getrandom=OK
+_GNU_SOURCE                    getline=OK    getrandom=OK
+```
+
+`getrandom` happens to survive under bare `-std=c11` on this glibc, but that is
+version-dependent and should not be relied on. Recommendation: define `-D_DEFAULT_SOURCE`
+in the Makefile `CFLAGS` (the minimal choice that exposes both the POSIX `getline` and the
+BSD-extension `getrandom`), or a per-file `#define` before the first include. This would
+otherwise halt Phase 0/1 GREEN immediately.
+
+Location: plan build section (CFLAGS) and architecture section (`getline`/`getrandom`);
+Phase 0.
+
+### Minor: de-duplicate `dependsOn` entries (schema requires uniqueItems)
+
+The pinned schema declares `dependency.dependsOn` with `uniqueItems: true`. The plan's L6
+guarantees no duplicate `dependencies.ref` but does not state that each `dependsOn` array is
+de-duplicated. A malformed `used-by` list with a repeated id (for example `used-by: X, X`),
+or overlapping resolved variants, would emit a duplicate `dependsOn` element and fail L2 on
+that fixture. The real sample has no duplicate ids within any `used-by` list, so the
+headline output is unaffected, but Phase 8 hardening should de-duplicate `dependsOn` (and
+ideally the `used-by` parse). Recommendation: state that `dependsOn` arrays are
+de-duplicated, consistent with the existing no-duplicate-refs guarantee.
+
+Location: plan "Semantic rules" / L6; Phase 4 and Phase 8.
+
+### Minor: Phase 1 RED tests should pin the D2 left-trim behaviour explicitly
+
+The D2 left-trim is now the plan's most consequential lexer behaviour, but Phase 1's RED
+list reads "continuation join with no inserted whitespace", which pins the no-insert rule,
+not the leading-indentation strip. Add an explicit Phase 1 unit test asserting that an
+indented continuation line is left-trimmed and that the trailing-space-before-`\` convention
+yields a single-space join (the root `description` is a ready fixture: it must assemble to
+`... both subject matter experts ...`, not with a run of spaces). Without it, the headline
+D2 fix has no direct unit-level guard and is only covered indirectly by the Phase 7 golden.
+
+Location: plan Phase 1 RED list; decision D2.
+
+### Note: state when licence input constraints are checked
+
+The licence input-constraint enforcement (at most one of
+`licence-text`/`licence-id`/`licence-expression`; `licence-url` only with `licence-text`)
+must run after platform resolution, since these keywords can in principle carry qualifiers.
+The sample has no licence-* qualifiers (verified: zero), so it is not exercised, but stating
+"checked post-platform-resolution" removes ambiguity for the implementer.
+
+## Verification
+
+- Tests: not run. No implementation exists; plan-stage review. Build-flag and library claims
+  were verified empirically against the target toolchain (gcc 12.2), and the schema
+  constraints (`dependsOn` uniqueItems, `serialNumber` pattern) against the pinned
+  `bom-1.7.schema.json`.
+
+## Recommendation
+
+Approve. The design, architecture, phasing, and legitimacy strategy are sound and every
+round-1 finding is resolved. The three remaining Minor items are implementation details:
+add `-D_DEFAULT_SOURCE` to CFLAGS (Phase 0), de-duplicate `dependsOn` (Phases 4 and 8), and
+add an explicit Phase 1 test for the D2 left-trim. None blocks starting implementation;
+handle them inline in the phases noted.
