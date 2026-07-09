@@ -1,0 +1,5 @@
+# Test-only dependencies for the sbom tool. The compiled binary has no runtime
+# dependencies; these drive the pytest integration and schema-validation suite.
+jsonschema>=4.20
+referencing>=0.30
+pytest>=8.0

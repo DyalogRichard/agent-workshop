@@ -1,0 +1,4 @@
+# Built C unit-test executables (sources and headers are kept).
+test_*
+!test_*.c
+!*.h

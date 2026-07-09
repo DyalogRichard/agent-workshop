@@ -5,3 +5,8 @@ __pycache__/
 .coverage
 htmlcov/
 .DS_Store
+
+# C build artefacts (sbom tool)
+*.o
+*.d
+/sbom/sbom
