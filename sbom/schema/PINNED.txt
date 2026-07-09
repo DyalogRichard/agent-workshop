@@ -1,0 +1,4 @@
+CycloneDX specification schemas, pinned.
+source: https://github.com/CycloneDX/specification
+commit: fac1ff6ed49c1d4801912cf7d7ce5dabbd773290
+files: bom-1.7.schema.json spdx.schema.json jsf-0.82.schema.json

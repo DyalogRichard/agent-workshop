@@ -1,0 +1,14 @@
+# 'gone' carries an empty qualifier: included only when no -D is given.
+% 0
+> root
+type: A
+name: Root
+% 1
+>[] gone
+type: L
+name: Gone
+used-by: root
+> kept
+type: L
+name: Kept
+used-by: root

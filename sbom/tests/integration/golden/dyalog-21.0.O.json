@@ -1,0 +1,1350 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:00000000-0000-4000-8000-000000000000",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-07-09T00:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "dyalog-development-environment",
+      "name": "Dyalog APL development environment",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "An APL-based development environment that allows both subject matter experts and IT specialists to efficiently convert ideas into software solutions.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "aps",
+      "name": "Auxiliary Processors",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "A library of non-APL external utility functions.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "conga",
+      "name": "Conga",
+      "publisher": "Dyalog Ltd.",
+      "version": "3.7.0",
+      "description": "Framework for TCP/IP communications.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "dotnet-interface",
+      "name": ".NET Interface",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "The Dyalog interface to .NET.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "dotnet-compiler",
+      "name": "Dyalog .NET Compiler",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "The Dyalog .NET compiler translates APL source files into executable code in the form of a Dyalog workspace or a .NET class.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "dyalog",
+      "name": "Dyalog APL development interpreter",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "Dyalog APL interpreter supporting an interactive session.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "dyalogrt",
+      "name": "Dyalog APL runtime interpreter",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "Dyalog APL interpreter for distributed applications.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "quad-na-dll",
+      "name": "The Dyalog Name Association shared library",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "A library containing the functions MEMCPY, STRNCPY and STRLEN.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "htmlrenderer",
+      "name": "HTMLRenderer",
+      "publisher": "Dyalog Ltd.",
+      "version": "21.0.__SVN__",
+      "description": "A built-in Dyalog object which provides a cross-platform mechanism for producing Graphical User Interfaces (GUIs), based on Hypertext Markup Language (HTML).",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sqapl",
+      "name": "SQAPL",
+      "publisher": "Dyalog Ltd.",
+      "version": "6.7",
+      "description": "An interface between APL and database drivers which conform to the Microsoft ODBC specification.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Dyalog Software Licence Agreement",
+            "url": "https://www.dyalog.com/uploads/documents/Dyalog_Developer_Software_Licence.pdf"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1982-2026 Dyalog Ltd.",
+      "externalReferences": [
+        {
+          "url": "https://www.dyalog.com/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.dyalog.com/security-vulnerabilities.htm",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-aplgit2",
+      "name": "aplteam-APLGit2",
+      "publisher": "Dyalog Ltd.",
+      "version": "0.28.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Kai Jaeger",
+      "purl": "pkg:github/aplteam/aplgit2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-apltreeutils2",
+      "name": "aplteam-APLTreeUtils2",
+      "publisher": "Dyalog Ltd.",
+      "version": "1.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2018-2023 Kai Jaeger",
+      "purl": "pkg:github/aplteam/apltreeutils2@v1.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-commtools",
+      "name": "aplteam-CommTools",
+      "publisher": "Dyalog Ltd.",
+      "version": "2.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Kai Jaeger",
+      "purl": "pkg:github/aplteam/commtools@v2.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-filesanddirs",
+      "name": "aplteam-FilesAndDirs",
+      "publisher": "Dyalog Ltd.",
+      "version": "7.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Kai Jaeger",
+      "purl": "pkg:github/aplteam/filesanddirs@v7.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-githubapiv3",
+      "name": "aplteam-GitHubAPIv3",
+      "publisher": "Dyalog Ltd.",
+      "version": "2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2018-2023 Kai Jaeger",
+      "purl": "pkg:github/aplteam/githubapiv3@v2.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-os-1",
+      "name": "aplteam-OS",
+      "publisher": "Dyalog Ltd.",
+      "version": "4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2018 APL Team Ltd",
+      "purl": "pkg:github/aplteam/os@v4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aplteam-os-2",
+      "name": "aplteam-OS",
+      "publisher": "Dyalog Ltd.",
+      "version": "4.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Kai Jaeger",
+      "purl": "pkg:github/aplteam/os@v4.1.0"
+    },
+    {
+      "type": "application",
+      "bom-ref": "cider",
+      "name": "cider",
+      "publisher": "Dyalog Ltd.",
+      "version": "0.52.1",
+      "description": "Cider is a project manager for Dyalog APL.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2025 Dyalog Ltd",
+      "purl": "pkg:github/aplteam/cider@v0.52.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/aplteam/Cider",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "apl333",
+      "name": "APL333 font",
+      "publisher": "Adrian Smith",
+      "description": "A proportionally spaced font with the same artwork as apl385.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Original artwork by Adrian Smith freely placed into the public domain."
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://apl385.com/fonts/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "apl335",
+      "name": "APL335 font",
+      "publisher": "Dyalog Ltd.",
+      "description": "A proportional version of APL387.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Unlicense"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://github.com/Dyalog/APL387",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "apl385",
+      "name": "APL385 font",
+      "publisher": "Adrian Smith",
+      "description": "A monospaced font developed with all APL software vendors in the late 1980s and enhanced as required with new characters to meet interpreter updates.",
+      "licenses": [
+        {
+          "license": {
+            "name": "Original artwork by Adrian Smith freely placed into the public domain."
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://apl385.com/fonts/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "apl387",
+      "name": "APL387 font",
+      "publisher": "Dyalog Ltd.",
+      "description": "A redrawn APL386 Unicode.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Unlicense"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://github.com/Dyalog/APL387",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "angle",
+      "name": "ANGLE - Almost Native Graphics Layer Engine",
+      "publisher": "Google LLC",
+      "version": "2.1",
+      "description": "Allows users of multiple operating systems to seamlessly run WebGL and other OpenGL ES content by translating OpenGL ES API calls to one of the hardware-supported APIs available for that platform.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright 2018 The ANGLE Project Authors. All rights reserved.",
+      "cpe": "cpe:2.3:a:google:angle:-:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "url": "https://github.com/google/angle",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "boost",
+      "name": "Boost C++ Libraries",
+      "publisher": "boost.org",
+      "version": "1.72.0",
+      "description": "A collection of peer-reviewed portable C++ source libraries.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSL-1.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:boost:boost:1.72.0:*:*:*:*:*:*:*",
+      "purl": "pkg:generic/boost@1.72.0",
+      "externalReferences": [
+        {
+          "url": "https://www.boost.org/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "chrome-elf",
+      "name": "Chrome Early Loading Framework (ELF)",
+      "publisher": "Google LLC",
+      "version": "138.0.7204.101",
+      "description": "A Chromium facility to execute code very early during process startup before other imported DLLs.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright 2015 The Chromium Authors",
+      "cpe": "cpe:2.3:a:google:chrome:138.0.7204.*:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "url": "https://github.com/chromium/chromium",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cef",
+      "name": "Chromium Embedded Framework (CEF)",
+      "publisher": "Marshall Greenblatt",
+      "version": "138.0.18+g8d99956+chromium-138.0.7204.101",
+      "description": "A simple framework for embedding Chromium-based browsers in other applications.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2008-2020 Marshall A. Greenblatt. Portions Copyright (c) 2006-2009 Google Inc. All rights reserved.",
+      "cpe": "cpe:2.3:a:chromiumembedded:chromium_embedded_framework:-:*:*:*:*:*:*:*",
+      "purl": "pkg:github/chromiumembedded/cef@138.0.18+g8d99956+chromium-138.0.7204.101",
+      "externalReferences": [
+        {
+          "url": "https://github.com/chromiumembedded/cef",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "double-conversion",
+      "name": "double-conversion library",
+      "publisher": "Google LLC",
+      "description": "Provides binary-decimal and decimal-binary routines for IEEE doubles.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright 2006-2011, the V8 project authors. All rights reserved.",
+      "externalReferences": [
+        {
+          "url": "https://github.com/google/double-conversion",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/google/double-conversion/security/advisories",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "dracula-theme",
+      "name": "Dracula theme",
+      "description": "\"The most famous theme ever created\".",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2023 Dracula Theme.",
+      "externalReferences": [
+        {
+          "url": "https://draculatheme.com/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "gcem",
+      "name": "GCE-Math (Generalized Constant Expression Math)",
+      "publisher": "Keith O'Hara (http://www.kthohr.com)",
+      "version": "1.13.1",
+      "description": "A templated C++ library enabling compile-time computation of mathematical functions.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2016-2020 Keith O'Hara.",
+      "purl": "pkg:github/kthohr/gcem@v1.13.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/kthohr/gcem",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "gmplib",
+      "name": "The GNU Multiple Precision Arithmetic Library",
+      "publisher": "The Free Software Foundation",
+      "version": "6.3.0",
+      "description": "A free library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating-point numbers.",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "copyright": "Copyright Free Software Foundation, Inc.",
+      "cpe": "cpe:2.3:a:gmplib:gmp:6.*:*:*:*:*:*:*:*",
+      "purl": "pkg:generic/gmp@6.3.0?download_url=https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz",
+      "externalReferences": [
+        {
+          "url": "https://gmplib.org/",
+          "type": "website"
+        },
+        {
+          "url": "https://gmplib.org/#STATUS",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "gnutls",
+      "name": "The GNU Transport Layer Security Library",
+      "publisher": "The Free Software Foundation",
+      "version": "3.8.10",
+      "description": "A secure communications library implementing the SSL, TLS and DTLS protocols and technologies around them.",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Free Software Foundation, Inc. and other contributors specified in the individual source files.",
+      "cpe": "cpe:2.3:a:gnu:gnutls:3.8.10:*:*:*:*:*:*:*",
+      "purl": "pkg:generic/gnutls@3.8.10",
+      "externalReferences": [
+        {
+          "url": "https://www.gnutls.org/index.html",
+          "type": "website"
+        },
+        {
+          "url": "https://www.gnutls.org/security-new.html",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "intel-decf",
+      "name": "Intel(R) Decimal Floating-Point Math Library",
+      "publisher": "Intel Corporation",
+      "version": "2.0 Update 4",
+      "description": "Software implementation of the IEEE 754-2019 Decimal Floating-Point Arithmetic specification.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2007-2025, Intel Corp.",
+      "externalReferences": [
+        {
+          "url": "https://www.intel.com/content/www/us/en/developer/articles/tool/intel-decimal-floating-point-math-library.html",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ilpack",
+      "name": "Lokad.ILPack",
+      "publisher": "Lokad",
+      "version": "0.2.0",
+      "description": "Exports a .NET type to a serialized assembly, with support for dynamic assemblies (i.e. custom IL generation).",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2019-2021 Lokad.",
+      "purl": "pkg:nuget/Lokad.ILPack@0.2.0",
+      "externalReferences": [
+        {
+          "url": "https://github.com/Lokad/ILPack",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/Lokad/ILPack/security",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lz4",
+      "name": "LZ4",
+      "publisher": "Yann Collet",
+      "version": "1.9.4",
+      "description": "A lossless compression algorithm.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2011-2020, Yann Collet.",
+      "cpe": "cpe:2.3:a:lz4_project:lz4:1.9.4:*:*:*:*:*:*:*",
+      "purl": "pkg:github/lz4/lz4@v1.9.4",
+      "externalReferences": [
+        {
+          "url": "https://github.com/lz4/lz4",
+          "type": "website"
+        },
+        {
+          "url": "https://github.com/lz4/lz4/security/advisories",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "listsort",
+      "name": "Mergesort For Linked Lists",
+      "publisher": "Simon Tatham",
+      "description": "An implementation of Mergesort for linked lists.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright 2001 Simon Tatham.",
+      "externalReferences": [
+        {
+          "url": "https://www.chiark.greenend.org.uk/~sgtatham/algorithms/listsort.html",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mt19937-64",
+      "name": "MT19937-64",
+      "publisher": "Department of Mathematics, Hiroshima University",
+      "version": "2004/9/29",
+      "description": "The 64-bit Mersenne Twister pseudorandom number generator.",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2004, Makoto Matsumoto and Takuji Nishimura, All rights reserved.",
+      "externalReferences": [
+        {
+          "url": "https://www.math.sci.hiroshima-u.ac.jp/m-mat/MT/emt.html",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nettle",
+      "name": "Nettle - a low-level cryptographic library",
+      "publisher": "Niels Moeller",
+      "version": "3.9.1",
+      "description": "A cryptographic library that is designed to fit easily in more or less any context: In crypto toolkits for object-oriented languages (C++, Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel space.",
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) Niels Moeller <nisse@lysator.liu.se> and other contributors specified in the individual source files.",
+      "cpe": "cpe:2.3:a:nettle_project:nettle:3.9:*:*:*:*:*:*:*",
+      "purl": "pkg:generic/nettle@3.9.1",
+      "externalReferences": [
+        {
+          "url": "https://www.lysator.liu.se/~nisse/nettle/",
+          "type": "website"
+        },
+        {
+          "url": "https://git.lysator.liu.se/nettle/nettle.atom",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "new-moon-theme",
+      "name": "New Moon",
+      "description": "An optimized dark theme for web development.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2019 Tania Rascia.",
+      "externalReferences": [
+        {
+          "url": "https://github.com/taniarascia/new-moon",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "nord-theme",
+      "name": "Nord",
+      "description": "A total of sixteen, carefully selected, dimmed pastel colors for a eye-comfortable, but yet colorful ambiance.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2016-present Sven Greb <development@svengreb.de> (https://www.svengreb.de)",
+      "externalReferences": [
+        {
+          "url": "https://www.nordtheme.com/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pcre2",
+      "name": "PCRE - Perl Compatible Regular Expressions",
+      "publisher": "pcre.org",
+      "version": "10.47",
+      "description": "A library of functions to support regular expressions whose syntax and semantics are as close as possible to those of the Perl 5 language.",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause WITH PCRE2-exception"
+        }
+      ],
+      "copyright": "Copyright (c) 1997-2007 University of Cambridge; Copyright (c) 2007-2024 Philip Hazel.",
+      "cpe": "cpe:2.3:a:pcre:pcre2:-:*:*:*:*:*:*:*",
+      "purl": "pkg:github/pcre2project/pcre2@pcre2-10.47",
+      "externalReferences": [
+        {
+          "url": "https://www.pcre.org/",
+          "type": "website"
+        },
+        {
+          "url": "https://www.pcre.org/original/changelog.txt",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sha-1",
+      "name": "SHA-1 (Secure Hash Algorithm 1)",
+      "publisher": "The Internet Society",
+      "version": "1.0",
+      "description": "Reference version of the SHA-1 hash algorithm.",
+      "licenses": [
+        {
+          "license": {
+            "name": "The Internet Society SHA-1 license"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) The Internet Society (2001)",
+      "externalReferences": [
+        {
+          "url": "https://datatracker.ietf.org/doc/html/rfc3174",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "stackwalker",
+      "name": "StackWalker",
+      "publisher": "Jochen Kalmbach",
+      "version": "v14",
+      "description": "A way to walk a callstack for any thread (own, other and remote).",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2005-2013, Jochen Kalmbach. All rights reserved.",
+      "externalReferences": [
+        {
+          "url": "https://github.com/JochenKalmbach/StackWalker",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "statslib",
+      "name": "StatsLib",
+      "publisher": "Keith O'Hara (http://www.kthohr.com)",
+      "version": "3.1.1",
+      "description": "A templated C++ library of statistical distribution functions, featuring unique compile-time computing capabilities and seamless integration with several popular linear algebra libraries.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright 2011-2020 Keith O'Hara.",
+      "purl": "pkg:github/kthohr/stats@v3.1.1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/kthohr/stats",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "ucd",
+      "name": "Unicode Character Database",
+      "publisher": "Unicode Inc",
+      "version": "12.1.0",
+      "description": "Comprises a number of data files listing Unicode character properties and related data.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Unicode-3.0"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1999-2026 Unicode Inc.",
+      "externalReferences": [
+        {
+          "url": "https://www.unicode.org/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "utf8proc",
+      "name": "utf8proc",
+      "publisher": "JuliaStrings",
+      "version": "2.10.0",
+      "description": "A small, clean C library that provides Unicode normalization, case-folding, and other operations for data in the UTF-8 encoding.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2014-2021 by Steven G. Johnson, Jiahao Chen, Tony Kelman, Jonas Fonseca, and other contributors listed in the git history.",
+      "purl": "pkg:github/juliastrings/utf8proc@v2.10.0",
+      "externalReferences": [
+        {
+          "url": "https://juliastrings.github.io/utf8proc/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "vulkan",
+      "name": "Vulkan",
+      "publisher": "The Khronos Group Inc.",
+      "description": "Loader for the Vulkan graphics library.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2015-2024 The Khronos Group Inc. Copyright (c) 2015-2024 Valve Corporation Copyright (c) 2015-2024 LunarG, Inc.",
+      "cpe": "cpe:2.3:a:khronos:vulkan:-:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "url": "https://www.vulkan.org/",
+          "type": "website"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "zlib-1",
+      "name": "zlib",
+      "publisher": "Jean-loup Gailly and Mark Adler",
+      "version": "1.3.1",
+      "description": "A Massively Spiffy Yet Delicately Unobtrusive Compression Library.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Zlib"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1995-2022 Jean-loup Gailly and Mark Adler.",
+      "cpe": "cpe:2.3:a:zlib:zlib:1.3:*:*:*:*:*:*:*",
+      "purl": "pkg:generic/zlib@1.3.1?download_url=https://zlib.net/zlib-1.3.1.tar.gz",
+      "externalReferences": [
+        {
+          "url": "http://zlib.net/",
+          "type": "website"
+        },
+        {
+          "url": "http://zlib.net/ChangeLog.txt",
+          "type": "advisories"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "zlib-2",
+      "name": "zlib",
+      "publisher": "Jean-loup Gailly and Mark Adler",
+      "version": "1.3.1.f-dyalog",
+      "description": "A Massively Spiffy Yet Delicately Unobtrusive Compression Library.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Zlib"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 1995-2022 Jean-loup Gailly and Mark Adler.",
+      "cpe": "cpe:2.3:a:zlib:zlib:1.3:*:*:*:*:*:*:*",
+      "externalReferences": [
+        {
+          "url": "http://zlib.net/",
+          "type": "website"
+        },
+        {
+          "url": "http://zlib.net/ChangeLog.txt",
+          "type": "advisories"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "dyalog-development-environment",
+      "dependsOn": [
+        "aps",
+        "conga",
+        "dotnet-interface",
+        "dotnet-compiler",
+        "dyalog",
+        "dyalogrt",
+        "quad-na-dll",
+        "htmlrenderer",
+        "sqapl",
+        "cider",
+        "apl333",
+        "apl335",
+        "apl385",
+        "apl387"
+      ]
+    },
+    {
+      "ref": "aps"
+    },
+    {
+      "ref": "conga",
+      "dependsOn": [
+        "gmplib",
+        "gnutls",
+        "intel-decf",
+        "nettle",
+        "sha-1",
+        "stackwalker",
+        "zlib-1"
+      ]
+    },
+    {
+      "ref": "dotnet-interface",
+      "dependsOn": [
+        "ilpack"
+      ]
+    },
+    {
+      "ref": "dotnet-compiler"
+    },
+    {
+      "ref": "dyalog",
+      "dependsOn": [
+        "double-conversion",
+        "dracula-theme",
+        "gcem",
+        "intel-decf",
+        "lz4",
+        "listsort",
+        "mt19937-64",
+        "new-moon-theme",
+        "nord-theme",
+        "pcre2",
+        "statslib",
+        "ucd",
+        "utf8proc",
+        "zlib-2"
+      ]
+    },
+    {
+      "ref": "dyalogrt",
+      "dependsOn": [
+        "double-conversion",
+        "dracula-theme",
+        "gcem",
+        "intel-decf",
+        "lz4",
+        "listsort",
+        "mt19937-64",
+        "new-moon-theme",
+        "nord-theme",
+        "pcre2",
+        "statslib",
+        "ucd",
+        "utf8proc",
+        "zlib-2"
+      ]
+    },
+    {
+      "ref": "quad-na-dll"
+    },
+    {
+      "ref": "htmlrenderer",
+      "dependsOn": [
+        "boost",
+        "cef"
+      ]
+    },
+    {
+      "ref": "sqapl"
+    },
+    {
+      "ref": "aplteam-aplgit2"
+    },
+    {
+      "ref": "aplteam-apltreeutils2"
+    },
+    {
+      "ref": "aplteam-commtools"
+    },
+    {
+      "ref": "aplteam-filesanddirs"
+    },
+    {
+      "ref": "aplteam-githubapiv3"
+    },
+    {
+      "ref": "aplteam-os-1"
+    },
+    {
+      "ref": "aplteam-os-2"
+    },
+    {
+      "ref": "cider",
+      "dependsOn": [
+        "aplteam-aplgit2",
+        "aplteam-apltreeutils2",
+        "aplteam-commtools",
+        "aplteam-filesanddirs",
+        "aplteam-githubapiv3",
+        "aplteam-os-1",
+        "aplteam-os-2"
+      ]
+    },
+    {
+      "ref": "apl333"
+    },
+    {
+      "ref": "apl335"
+    },
+    {
+      "ref": "apl385"
+    },
+    {
+      "ref": "apl387"
+    },
+    {
+      "ref": "angle"
+    },
+    {
+      "ref": "boost"
+    },
+    {
+      "ref": "chrome-elf"
+    },
+    {
+      "ref": "cef",
+      "dependsOn": [
+        "angle",
+        "chrome-elf",
+        "vulkan"
+      ]
+    },
+    {
+      "ref": "double-conversion"
+    },
+    {
+      "ref": "dracula-theme"
+    },
+    {
+      "ref": "gcem"
+    },
+    {
+      "ref": "gmplib"
+    },
+    {
+      "ref": "gnutls"
+    },
+    {
+      "ref": "intel-decf"
+    },
+    {
+      "ref": "ilpack"
+    },
+    {
+      "ref": "lz4"
+    },
+    {
+      "ref": "listsort"
+    },
+    {
+      "ref": "mt19937-64"
+    },
+    {
+      "ref": "nettle"
+    },
+    {
+      "ref": "new-moon-theme"
+    },
+    {
+      "ref": "nord-theme"
+    },
+    {
+      "ref": "pcre2"
+    },
+    {
+      "ref": "sha-1"
+    },
+    {
+      "ref": "stackwalker"
+    },
+    {
+      "ref": "statslib"
+    },
+    {
+      "ref": "ucd"
+    },
+    {
+      "ref": "utf8proc"
+    },
+    {
+      "ref": "vulkan"
+    },
+    {
+      "ref": "zlib-1"
+    },
+    {
+      "ref": "zlib-2"
+    }
+  ]
+}
