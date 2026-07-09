@@ -1,0 +1,7 @@
+# Values containing characters that must be JSON-escaped.
+% 0
+> app
+type: A
+name: App
+description: "Quoted title" and a \ mid-line backslash
+copyright: Copyright (c) 2026 "Someone"

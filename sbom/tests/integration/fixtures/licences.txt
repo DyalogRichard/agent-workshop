@@ -1,0 +1,18 @@
+# Exercises all three licence forms.
+% 0
+> root
+type: A
+name: Root
+licence-text: Custom Proprietary Licence
+licence-url: https://example.com/licence.pdf
+% 1
+> by-id
+type: L
+name: ByIdLib
+licence-id: MIT
+used-by: root
+> by-expr
+type: L
+name: ByExprLib
+licence-expression: BSD-3-Clause WITH PCRE2-exception
+used-by: root

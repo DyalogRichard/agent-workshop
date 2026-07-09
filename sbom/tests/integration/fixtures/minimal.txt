@@ -1,0 +1,6 @@
+# Smallest useful input: a single root component.
+% 0
+> product
+type: A
+name: Example Product
+version: 1.0.0
